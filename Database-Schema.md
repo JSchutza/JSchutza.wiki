@@ -51,20 +51,26 @@
 | column name    | data type     | details               |
 |----------------|---------------|-----------------------|
 | id             | int           | not null, primary key |
-|
-
-
-
-
-
-
-
-
-
-
+|bulletpoint_id  | int           | not null, FK          |
+| title          | text          | not null              |
+| company_name   | text          | not null              |
+| start_date     | datetime      | not null              |
+| end_date       | datetime      | not null              |
 
 -----------------------------------------------------------
-# NameHere
+# Educations
 | column name    | data type     | details               |
 |----------------|---------------|-----------------------|
 | id             | int           | not null, primary key |
+| title          | text          | not null,             |
+|instutution_name| text          | not null,             |
+| start_year     | datetime      | not null              |
+| end_year       | datetime      | not null              |
+
+-----------------------------------------------------------
+# Bulletpoints
+| column name    | data type     | details               |
+|----------------|---------------|-----------------------|
+| id             | int           | not null, primary key |
+| description    | text          | not null,             |
+
