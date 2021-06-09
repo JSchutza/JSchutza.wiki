@@ -40,10 +40,10 @@
 | id             | int           | not null, primary key |
 | project_name   | text          | not null              |
 | project_img    | text          | not null              |
-|                |               |                       |
-|                |               |                       |
-|                |               |                       |
-|                |               |                       |
+| description    | text          | not null              |
+| live_link      | text          | not null              |
+| github_link    | text          | not null              |
+| used_tech      | text          | not null              |
 |                |               |                       |
 
 
