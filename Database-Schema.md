@@ -25,6 +25,13 @@
 | education_id   | int           | not null, FK          |
 
 
+-----------------------------------------------------------
+# Skills
+| column name    | data type     | details               |
+|----------------|---------------|-----------------------|
+| id             | int           | not null, primary key |
+| title          | text          | not null              |
+| percentage     | float         | allow null            |
 
 
 
