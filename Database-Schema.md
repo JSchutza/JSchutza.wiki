@@ -44,7 +44,7 @@
 | live_link      | text          | not null              |
 | github_link    | text          | not null              |
 | used_tech      | text          | not null              |
-|                |               |                       |
+| bulletpoint_id | int           | not null, FK          |
 
 
 
