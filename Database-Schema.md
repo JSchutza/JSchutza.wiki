@@ -33,6 +33,18 @@
 | title          | text          | not null              |
 | percentage     | float         | allow null            |
 
+-----------------------------------------------------------
+# Projects
+| column name    | data type     | details               |
+|----------------|---------------|-----------------------|
+| id             | int           | not null, primary key |
+| project_name   | text          | not null              |
+| project_img    | text          | not null              |
+|                |               |                       |
+|                |               |                       |
+|                |               |                       |
+|                |               |                       |
+|                |               |                       |
 
 
 
