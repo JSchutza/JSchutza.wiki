@@ -14,10 +14,13 @@
 | linkedin_link  | text          | not null,             |
 
 -----------------------------------------------------------
-# NameHere
+# Resumes
 | column name    | data type     | details               |
 |----------------|---------------|-----------------------|
 | id             | int           | not null, primary key |
+| user_id        | int           | not null, FK          |
+| skill_id       | int           | not null, FK          |
+
 
 
 
