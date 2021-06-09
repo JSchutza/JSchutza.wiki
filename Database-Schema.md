@@ -20,7 +20,9 @@
 | id             | int           | not null, primary key |
 | user_id        | int           | not null, FK          |
 | skill_id       | int           | not null, FK          |
-
+| project_id     | int           | not null, FK          |
+| experience_id  | int           | not null, FK          |
+| education_id   | int           | not null, FK          |
 
 
 
