@@ -46,9 +46,12 @@
 | used_tech      | text          | not null              |
 | bulletpoint_id | int           | not null, FK          |
 
-
-
-
+-----------------------------------------------------------
+# Experiences
+| column name    | data type     | details               |
+|----------------|---------------|-----------------------|
+| id             | int           | not null, primary key |
+|
 
 
 
